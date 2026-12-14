@@ -42,59 +42,17 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Starburst Galaxy](https://starburst.io)**  
-
-  Fully managed, cloud-native distributed SQL query engine powered by Trino enabling high-speed federated queries across S3, Iceberg, Snowflake, PostgreSQL, MongoDB, and Kafka.
-
-
-
-- **[Dremio Cloud](https://dremio.com)**  
-
-  Unified lakehouse and data federation platform featuring Apache Arrow acceleration, Reflections caching, and live federated joins across relational databases and object stores.
-
-
-
-- **[Denodo Platform (Denodo Cloud)](https://denodo.com)**  
-
-  Enterprise logical data management and data virtualization suite abstracting disparate databases, cloud warehouses, SaaS APIs, and mainframes into a single governed semantic layer.
-
-
-
-- **[MongoDB Atlas Data Federation](https://mongodb.com)**  
-
-  Cloud service allowing developers to query and join live MongoDB Atlas clusters alongside AWS S3, Azure Blob, and HTTP data stores using standard MQL and SQL.
-
-
-
-- **[Google BigQuery Omni](https://google.com)**  
-
-  Multi-cloud analytics engine running BigQuery compute directly inside AWS and Azure regions to query S3 and ADLS data without cross-cloud egress movement.
-
-
-
-- **[Snowflake (External Tables, Iceberg & Omni-Channel Connectors)](https://snowflake.com)**  
-
-  Cloud data platform supporting federated querying over external Apache Iceberg tables, cloud object stores, and cross-cloud data shares from a unified SQL engine.
-
-
-
-- **[CData Connect Cloud](https://cdata.com)**  
-
-  Managed cloud data connectivity and virtualization hub exposing 250+ enterprise SaaS, ERP, CRM, and database sources via standardized SQL, OData, and GraphQL endpoints.
-
-
-
-- **[Hasura Data Delivery Network (DDN)](https://hasura.io)**  
-
-  Managed distributed GraphQL and semantic data federation platform uniting disparate databases, microservices, and domain subgraphs into a low-latency unified API.
-
-
-
-- **[TIBCO Data Virtualization](https://tibco.com)**  
-
-  Enterprise data virtualization software federating multiple data sources into virtualized views with intelligent query optimization, caching, and role-based security.
+| Product | Description | Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google BigQuery Omni](https://google.com)** | Multi-cloud analytics engine running BigQuery compute directly inside AWS and Azure regions to query S3 and ADLS data without cross-cloud egress movement. | Capacity pricing (BigQuery Editions / slot-hours) + cloud egress; standard BigQuery on-demand starts at $6.25/TiB. | Forever free tier (standard BigQuery): 1 TiB query processing/month and 10 GiB active logical storage/month (Omni requires paid capacity). | ~$3.0T–$3.6T market cap (~$471B TTM revenue, Alphabet) |
+| **[Snowflake (External Tables, Iceberg & Omni-Channel Connectors)](https://snowflake.com)** | Cloud data platform supporting federated querying over external Apache Iceberg tables, cloud object stores, and cross-cloud data shares from a unified SQL engine. | Standard tier starts at ~$2.00/credit (on-demand) + ~$23/TB/month storage; Enterprise ~$3.00/credit. | 30-day free trial with $400 in free compute credits (whichever comes first). | ~$95B–$100B market cap (~$4.7B annual revenue) |
+| **[MongoDB Atlas Data Federation](https://mongodb.com)** | Cloud service allowing developers to query and join live MongoDB Atlas clusters alongside AWS S3, Azure Blob, and HTTP data stores using standard MQL and SQL. | $5.00 per TB of processed data (10 MB minimum/query) + data transfer fees; Atlas Flex starts at ~$8–$30/month. | Forever free tier (Atlas M0): $0 for 512 MB storage on shared RAM/vCPUs (Data Federation is usage-billed). | ~$20B–$21B market cap |
+| **[TIBCO Data Virtualization](https://tibco.com)** | Enterprise data virtualization software federating multiple data sources into virtualized views with intelligent query optimization, caching, and role-based security. | Enterprise custom quote based on CPU cores/container nodes and deployment environment. | 30-day enterprise evaluation/PoC license via sales with trial SSL certificates and non-production resource caps. | Multi-billion dollar private conglomerate (Cloud Software Group) |
+| **[Starburst Galaxy](https://starburst.io)** | Fully managed, cloud-native distributed SQL query engine powered by Trino enabling high-speed federated queries across S3, Iceberg, Snowflake, PostgreSQL, MongoDB, and Kafka. | Pro tier starts at $0.50/compute credit; Enterprise $0.75/credit; Mission-Critical $1.00/credit. | 30-day free trial with $500 in compute credits, then downgrades to a forever free tier limited to 3 clusters. | ~$3.35B–$3.4B valuation ($100M+ ARR) |
+| **[Dremio Cloud](https://dremio.com)** | Unified lakehouse and data federation platform featuring Apache Arrow acceleration, Reflections caching, and live federated joins across relational databases and object stores. | Pay-as-you-go starts at $0.20 per DCU-hour + ~$23/TB/month managed storage. | 30-day free trial with $400 in credits; Standard/free tier capped at ~10 users, ~200 tables, ~1,000 views, and small engines. | $1B+ valuation (Unicorn) |
+| **[Hasura Data Delivery Network (DDN)](https://hasura.io)** | Managed distributed GraphQL and semantic data federation platform uniting disparate databases, microservices, and domain subgraphs into a low-latency unified API. | Base tier starts at ~$5 per active model/month; Private DDN add-on ~$1,000/AZ/month. | Forever free tier for solo developers: unlimited models at unlimited scale for 1 developer with basic observability. | ~$1B valuation ($40M+ ARR) |
+| **[CData Connect Cloud](https://cdata.com)** | Managed cloud data connectivity and virtualization hub exposing 250+ enterprise SaaS, ERP, CRM, and database sources via standardized SQL, OData, and GraphQL endpoints. | Paid starter/professional tiers begin at ~$79–$119+/month (billed annually). | 15-day free trial with full Pro features; post-trial free tier limited to 1 user, 3 data sources, 50 queries/month, and 5,000 records/query. | $800M valuation (~$100M revenue) |
+| **[Denodo Platform (Denodo Cloud)](https://denodo.com)** | Enterprise logical data management and data virtualization suite abstracting disparate databases, cloud warehouses, SaaS APIs, and mainframes into a single governed semantic layer. | Hourly Pay-As-You-Go via AWS/Azure/GCP marketplaces based on instance size; annual enterprise plans custom-quoted. | 30-day free trial for Professional edition on cloud marketplaces (single-server instance; auto-converts to PAYG after 30 days). | ~$160M–$290M est. ARR ($330M–$410M+ funding) |
 
 
 
