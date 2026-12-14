@@ -55,63 +55,63 @@ The global **Data Virtualization & Cross-Source Data Federation** market is valu
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
   Fast in-process analytical SQL database capable of zero-ETL cross-source joins directly across local/remote Parquet, Iceberg, PostgreSQL, MySQL, SQLite, and S3 files in a single query.
 
-- **[MindsDB](https://github.com/mindsdb/mindsdb)** [![GitHub stars](https://img.shields.io/github/stars/mindsdb/mindsdb?style=social&color=white)](https://github.com/mindsdb/mindsdb/stargazers)  
+- **[MindsDB](https://github.com/mindsdb/mindsdb)** [![GitHub_Stars](https://img.shields.io/github/stars/mindsdb/mindsdb?style=social&color=white)](https://github.com/mindsdb/mindsdb/stargazers)  
   Open-source federated AI query engine connecting hundreds of databases, data warehouses, and SaaS apps into a unified SQL interface with embedded ML/LLM inference.
 
-- **[Hasura GraphQL Engine](https://github.com/hasura/graphql-engine)** [![GitHub stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers)  
+- **[Hasura GraphQL Engine](https://github.com/hasura/graphql-engine)** [![GitHub_Stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers)  
   Blazing-fast, instant GraphQL & REST API engine that federates PostgreSQL, SQL Server, BigQuery, and remote schemas with declarative role-based access control.
 
-- **[PostgreSQL Foreign Data Wrappers (FDW Ecosystem)](https://github.com/postgres/postgres)** [![GitHub stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
+- **[PostgreSQL Foreign Data Wrappers (FDW Ecosystem)](https://github.com/postgres/postgres)** [![GitHub_Stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
   Native SQL/MED federation layer inside PostgreSQL (`postgres_fdw`, `mysql_fdw`, `mongo_fdw`, `multicorn`) enabling live cross-database joins and materialized views.
 
-- **[Cube (Cube Core)](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+- **[Cube (Cube Core)](https://github.com/cube-js/cube)** [![GitHub_Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
   Open-source semantic layer and universal API gateway sitting atop cloud data warehouses and federated SQL engines to deliver governed SQL, REST, and GraphQL metrics.
 
-- **[Presto (PrestoDB)](https://github.com/prestodb/presto)** [![GitHub stars](https://img.shields.io/github/stars/prestodb/presto?style=social&color=white)](https://github.com/prestodb/presto/stargazers)  
+- **[Presto (PrestoDB)](https://github.com/prestodb/presto)** [![GitHub_Stars](https://img.shields.io/github/stars/prestodb/presto?style=social&color=white)](https://github.com/prestodb/presto/stargazers)  
   High-performance open-source distributed SQL query engine originally created at Meta for interactive federated analytics across data lakes, relational stores, and NoSQL backends.
 
-- **[Trino](https://github.com/trinodb/trino)** [![GitHub stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
+- **[Trino](https://github.com/trinodb/trino)** [![GitHub_Stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
   The industry-standard distributed SQL query engine built from the ground up to federate and join massive datasets across 40+ connectors (Iceberg, Hive, Postgres, MySQL, MongoDB, Kafka, S3) without moving data.
 
-- **[Apache DataFusion](https://github.com/apache/datafusion)** [![GitHub stars](https://img.shields.io/github/stars/apache/datafusion?style=social&color=white)](https://github.com/apache/datafusion/stargazers)  
+- **[Apache DataFusion](https://github.com/apache/datafusion)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/datafusion?style=social&color=white)](https://github.com/apache/datafusion/stargazers)  
   Extensible query execution framework written in Rust using Apache Arrow, widely used as the core engine for building custom federated SQL and cross-source query planners.
 
-- **[Steampipe](https://github.com/turbot/steampipe)** [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
+- **[Steampipe](https://github.com/turbot/steampipe)** [![GitHub_Stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
   Zero-ETL open-source SQL query engine built on PostgreSQL Foreign Data Wrappers that lets you query 140+ cloud APIs, SaaS tools, GitHub, Kubernetes, and Terraform state using standard SQL.
 
-- **[Apache Calcite](https://github.com/apache/calcite)** [![GitHub stars](https://img.shields.io/github/stars/apache/calcite?style=social&color=white)](https://github.com/apache/calcite/stargazers)  
+- **[Apache Calcite](https://github.com/apache/calcite)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/calcite?style=social&color=white)](https://github.com/apache/calcite/stargazers)  
   Dynamic data management and cost-based query optimization framework powering cross-source SQL parsing, federation pushdown, and planning across dozens of data systems.
 
-- **[GraphQL Mesh](https://github.com/ardatan/graphql-mesh)** [![GitHub stars](https://img.shields.io/github/stars/ardatan/graphql-mesh?style=social&color=white)](https://github.com/ardatan/graphql-mesh/stargazers)  
+- **[GraphQL Mesh](https://github.com/ardatan/graphql-mesh)** [![GitHub_Stars](https://img.shields.io/github/stars/ardatan/graphql-mesh?style=social&color=white)](https://github.com/ardatan/graphql-mesh/stargazers)  
   Versatile open-source API and data federation gateway transforming OpenAPI/Swagger, gRPC, SOAP, PostgreSQL, MongoDB, and OData sources into a single unified GraphQL supergraph.
 
-- **[Spice.ai (Spice OSS)](https://github.com/spiceai/spiceai)** [![GitHub stars](https://img.shields.io/github/stars/spiceai/spiceai?style=social&color=white)](https://github.com/spiceai/spiceai/stargazers)  
+- **[Spice.ai (Spice OSS)](https://github.com/spiceai/spiceai)** [![GitHub_Stars](https://img.shields.io/github/stars/spiceai/spiceai?style=social&color=white)](https://github.com/spiceai/spiceai/stargazers)  
   Portable SQL query and AI-ready data federation runtime built on Apache DataFusion, DuckDB, and Arrow Flight to materialize and join datasets across clouds and databases.
 
-- **[chDB](https://github.com/chdb-io/chdb)** [![GitHub stars](https://img.shields.io/github/stars/chdb-io/chdb?style=social&color=white)](https://github.com/chdb-io/chdb/stargazers)  
+- **[chDB](https://github.com/chdb-io/chdb)** [![GitHub_Stars](https://img.shields.io/github/stars/chdb-io/chdb?style=social&color=white)](https://github.com/chdb-io/chdb/stargazers)  
   In-process ClickHouse SQL engine powered by Python/Go/Rust bindings enabling instant federated queries across Parquet, Arrow, S3, MySQL, and PostgreSQL sources.
 
-- **[Apache Drill](https://github.com/apache/drill)** [![GitHub stars](https://img.shields.io/github/stars/apache/drill?style=social&color=white)](https://github.com/apache/drill/stargazers)  
+- **[Apache Drill](https://github.com/apache/drill)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/drill?style=social&color=white)](https://github.com/apache/drill/stargazers)  
   Schema-free SQL query engine for Hadoop, NoSQL (MongoDB, HBase), and cloud storage (S3, Azure Blob), supporting self-describing data and cross-source joins.
 
-- **[Dremio OSS](https://github.com/dremio/dremio-oss)** [![GitHub stars](https://img.shields.io/github/stars/dremio/dremio-oss?style=social&color=white)](https://github.com/dremio/dremio-oss/stargazers)  
+- **[Dremio OSS](https://github.com/dremio/dremio-oss)** [![GitHub_Stars](https://img.shields.io/github/stars/dremio/dremio-oss?style=social&color=white)](https://github.com/dremio/dremio-oss/stargazers)  
   Open-source edition of Dremio's lakehouse and data federation platform featuring Apache Arrow acceleration and federated SQL across object stores and relational databases.
 
-- **[WunderGraph Cosmo](https://github.com/wundergraph/cosmo)** [![GitHub stars](https://img.shields.io/github/stars/wundergraph/cosmo?style=social&color=white)](https://github.com/wundergraph/cosmo/stargazers)  
+- **[WunderGraph Cosmo](https://github.com/wundergraph/cosmo)** [![GitHub_Stars](https://img.shields.io/github/stars/wundergraph/cosmo?style=social&color=white)](https://github.com/wundergraph/cosmo/stargazers)  
   Full-lifecycle open-source GraphQL Federation and API management platform featuring a high-speed Go router, schema registry, and distributed tracing across microservices and data sources.
 
-- **[GlareDB](https://github.com/GlareDB/glaredb)** [![GitHub stars](https://img.shields.io/github/stars/GlareDB/glaredb?style=social&color=white)](https://github.com/GlareDB/glaredb/stargazers)  
+- **[GlareDB](https://github.com/GlareDB/glaredb)** [![GitHub_Stars](https://img.shields.io/github/stars/GlareDB/glaredb?style=social&color=white)](https://github.com/GlareDB/glaredb/stargazers)  
   Fast, Rust-based SQL database engineered specifically for querying and joining operational databases (Postgres, MySQL, MongoDB) alongside data warehouses (Snowflake, BigQuery) and Parquet files.
 
-- **[Apollo Router & Federation](https://github.com/apollographql/router)** [![GitHub stars](https://img.shields.io/github/stars/apollographql/router?style=social&color=white)](https://github.com/apollographql/router/stargazers)  
+- **[Apollo Router & Federation](https://github.com/apollographql/router)** [![GitHub_Stars](https://img.shields.io/github/stars/apollographql/router?style=social&color=white)](https://github.com/apollographql/router/stargazers)  
   High-throughput Rust-based GraphQL Federation gateway unifying distributed domain subgraphs and underlying data sources into a single declarative supergraph.
 
-- **[Teiid (Red Hat / JBoss)](https://github.com/teiid/teiid)** [![GitHub stars](https://img.shields.io/github/stars/teiid/teiid?style=social&color=white)](https://github.com/teiid/teiid/stargazers)  
+- **[Teiid (Red Hat / JBoss)](https://github.com/teiid/teiid)** [![GitHub_Stars](https://img.shields.io/github/stars/teiid/teiid?style=social&color=white)](https://github.com/teiid/teiid/stargazers)  
   Mature open-source data virtualization system allowing applications to access data from multiple heterogeneous relational, NoSQL, and flat-file stores through unified JDBC/ODBC/OData views.
 
 ### 🧩 Additional Strong Open-Source Ecosystem Tools
